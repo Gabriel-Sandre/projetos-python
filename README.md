@@ -1,11 +1,11 @@
 # Projetos em Python — Gabriel Sandre
 
-![Tests](https://img.shields.io/github/actions/workflow/status/Gabriel-Sandre/Codando_Gb/tests.yml?branch=main&style=flat-square&label=tests)
+![Tests](https://img.shields.io/github/actions/workflow/status/Gabriel-Sandre/projetos-python/tests.yml?branch=main&style=flat-square&label=tests)
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=flat-square&logo=flask&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-embedded-07405E?style=flat-square&logo=sqlite&logoColor=white)
-![License](https://img.shields.io/github/license/Gabriel-Sandre/Codando_Gb?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/Gabriel-Sandre/Codando_Gb?style=flat-square)
+![License](https://img.shields.io/github/license/Gabriel-Sandre/projetos-python?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/Gabriel-Sandre/projetos-python?style=flat-square)
 
 Três aplicações em Python, feitas para exercitar back-end, banco de dados e testes — não são exercícios soltos: cada uma roda, tem README próprio, testes com pytest e instruções de execução. Escrito enquanto busco minha primeira vaga como desenvolvedor júnior.
 
